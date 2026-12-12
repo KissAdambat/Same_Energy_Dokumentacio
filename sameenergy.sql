@@ -112,8 +112,8 @@ CREATE TABLE `users` (
   `password` varchar(255) NOT NULL,
   `phone` varchar(30) DEFAULT NULL,
   `address` varchar(255) DEFAULT NULL,
-  `Role` enum('Customer','Admin','Developer') NOT NULL DEFAULT 'Customer'
-  `profile_img` varchar(255) COLLATE utf8mb4_hungarian_ci DEFAULT NULL,
+  `Role` enum('Customer','Admin','Developer') NOT NULL DEFAULT 'Customer',
+  `profile_img` varchar(255) COLLATE utf8mb4_hungarian_ci DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_hungarian_ci;
 
 --
